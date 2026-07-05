@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marine Life Icebreaker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e0f7fa;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #006064;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 1.5em;
+      color: #004d40;
+    }
+    button {
+      background: #00796b;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    button:hover {
+      background: #004d40;
+    }
+    .rules {
+      margin-top: 40px;
+      text-align: left;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>🌊 Marine Life Icebreaker 🌊</h1>
+  <p>Click the button to get your random marine life and dive signal!</p>
+  <button onclick="assignMarineLife()">Get My Marine Life</button>
+  <div id="result"></div>
+
+  <div class="rules">
+    <h2>Rules</h2>
+    <ul>
+      <li>Each participant clicks the button once to receive a random marine life and its dive signal.</li>
+      <li>Show your dive signal to the group without speaking.</li>
+      <li>Others must guess your marine life based on the signal.</li>
+      <li>No repeating signals — if duplicate appears, redraw.</li>
+      <li>Have fun and learn new dive signals together!</li>
+    </ul>
+  </div>
+
+  <script>
+    const marineLife = [
+      {name: "Shark", signal: "Flat hand on forehead like a fin"},
+      {name: "Turtle", signal: "Hands stacked, thumbs out moving like flippers"},
+      {name: "Octopus", signal: "Wiggling fingers spread out"},
+      {name: "Dolphin", signal: "Hand arched moving forward like a dolphin"},
+      {name: "Jellyfish", signal: "Hand pulsing downward"},
+      {name: "Ray", signal: "Flat arms gliding side to side"},
+      {name: "Crab", signal: "Hands pinching like claws"},
+      {name: "Eel", signal: "Hand moving like a snake"},
+      {name: "Seahorse", signal: "Fist with thumb up moving gently"},
+      {name: "Whale", signal: "Arm sweeping wide like a tail"},
+      {name: "Starfish", signal: "Spread fingers wide like a star"},
+      {name: "Lobster", signal: "Hands mimicking large claws"},
+      {name: "Seal", signal: "Clapping hands together"},
+      {name: "Penguin", signal: "Arms stiff at sides waddling"},
+      {name: "Moray Eel", signal: "Hand darting forward like a bite"},
+      {name: "Swordfish", signal: "Hand extended forward like a spear"},
+      {name: "Sea Lion", signal: "Arms flapping like fins"},
+      {name: "Manatee", signal: "Hands rounded moving slowly"},
+      {name: "Sea Snake", signal: "Arm slithering motion"},
+      {name: "Pufferfish", signal: "Cheeks puffed out, arms rounded"},
+      {name: "Clownfish", signal: "Small fish swimming motion"},
+      {name: "Angelfish", signal: "Hands curved like wings"},
+      {name: "Barracuda", signal: "Hand darting forward quickly"},
+      {name: "Manta Ray", signal: "Arms gliding wide"},
+      {name: "Sea Urchin", signal: "Fingers spiked outward"},
+      {name: "Coral", signal: "Hands branching upward"},
+      {name: "Sea Cucumber", signal: "Hands slowly moving forward"},
+      {name: "Squid", signal: "Arms dangling downward"},
+      {name: "Sea Otter", signal: "Hands rubbing together"},
+      {name: "Walrus", signal: "Fingers as tusks"},
+      {name: "Seal Pup", signal: "Small clapping motion"},
+      {name: "Blue Tang", signal: "Hand swimming side to side"},
+      {name: "Lionfish", signal: "Fingers spread like spines"},
+      {name: "Stingray", signal: "Flat arms gliding"},
+      {name: "Hammerhead Shark", signal: "Hands wide apart on head"},
+      {name: "Parrotfish", signal: "Hand mimicking beak"},
+      {name: "Sea Turtle Hatchling", signal: "Tiny flipper motion"},
+      {name: "Beluga Whale", signal: "Arm sweeping gently"},
+      {name: "Orca", signal: "Arm arched like dorsal fin"},
+      {name: "Sea Dragon", signal: "Hands fluttering like leaves"},
+      {name: "Shrimp", signal: "Hand snapping motion"},
+      {name: "Krill", signal: "Tiny finger wiggles"},
+      {name: "Nudibranch", signal: "Hands waving slowly"},
+      {name: "Sea Anemone", signal: "Fingers waving upward"},
+      {name: "Horseshoe Crab", signal: "Hands curved like shell"},
+      {name: "Cutlassfish", signal: "Hand slicing motion"},
+      {name: "Flying Fish", signal: "Arms flapping outward"},
+      {name: "Sea Sponge", signal: "Hands pressed together"},
+      {name: "Grouper", signal: "Hands opening wide like mouth"},
+      {name: "Snapper", signal: "Hand snapping motion"}
+    ];
+
+    function assignMarineLife() {
+      const randomIndex = Math.floor(Math.random() * marineLife.length);
+      const chosen = marineLife[randomIndex];
+      document.getElementById("result").innerHTML =
+        `🐠 Your marine life: <strong>${chosen.name}</strong><br>🤿 Dive signal: ${chosen.signal}`;
+    }
+  </script>
+</body>
+</html>
